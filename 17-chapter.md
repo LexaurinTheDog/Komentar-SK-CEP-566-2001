@@ -64,9 +64,7 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 
 ### § 144
 
-> (1)
->
-> Ak Národná banka Slovenska zistí nedostatky v činnosti obchodníka s cennými papiermi alebo pobočky zahraničného obchodníka s cennými papiermi spočívajúce v nedodržiavaní podmienok určených v povolení podľa § 55 alebo § 56 alebo v rozhodnutí o predchádzajúcom súhlase, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených obchodníkovi s cennými papiermi alebo pobočke zahraničného obchodníka s cennými papiermi, v nedodržiavaní podmienok podľa § 55 ods. 2 a 6 a § 56 ods. 2 a 9, v nedodržiavaní podmienok podľa § 71c, § 135, tohto paragrafu a § 157 alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných zákonov¹¹⁰ᵉ) alebo iných všeobecne záväzných právnych predpisov, ktoré sa vzťahujú na výkon činností obchodníka s cennými papiermi alebo, ak je preukázané, že obchodník s cennými papiermi počas 12 po sebe nasledujúcich kalendárnych mesiacov pravdepodobne nedodrží ustanovenia tohto zákona alebo osobitného predpisu,⁵⁰ᶜᵇ) môže Národná banka Slovenska
+> (1) Ak Národná banka Slovenska zistí nedostatky v činnosti obchodníka s cennými papiermi alebo pobočky zahraničného obchodníka s cennými papiermi spočívajúce v nedodržiavaní podmienok určených v povolení podľa § 55 alebo § 56 alebo v rozhodnutí o predchádzajúcom súhlase, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených obchodníkovi s cennými papiermi alebo pobočke zahraničného obchodníka s cennými papiermi, v nedodržiavaní podmienok podľa § 55 ods. 2 a 6 a § 56 ods. 2 a 9, v nedodržiavaní podmienok podľa § 71c, § 135, tohto paragrafu a § 157 alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných zákonov110e) alebo iných všeobecne záväzných právnych predpisov, ktoré sa vzťahujú na výkon činností obchodníka s cennými papiermi alebo, ak je preukázané, že obchodník s cennými papiermi počas 12 po sebe nasledujúcich kalendárnych mesiacov pravdepodobne nedodrží ustanovenia tohto zákona alebo osobitného predpisu,50cb) môže Národná banka Slovenska
 >
 > a) uložiť obchodníkovi s cennými papiermi alebo zahraničnému obchodníkovi s cennými papiermi opatrenia na odstránenie a nápravu zistených nedostatkov,
 >
@@ -82,7 +80,7 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > 2. dvojnásobok sumy obohatenia v súvislosti s porušením týchto ustanovení, ak je túto sumu možné určiť,
 >
-> 3. 10 % celkového čistého ročného obratu obchodníka s cennými papiermi alebo zahraničného obchodníka s cennými papiermi vrátane hrubého príjmu pozostávajúceho z výnosov z úrokov a podobných výnosov, kladných výnosov z akcií a iných cenných papierov s pohyblivým výnosom alebo pevným výnosom a výnosov z provízií alebo poplatkov podľa osobitného predpisu¹¹⁰ᵉᵃ) v predchádzajúcom kalendárnom roku, ak ide o nedodržanie niektorej z podmienok podľa § 71, § 71d až 71dd, § 74b až 74d; ak je obchodník s cennými papiermi dcérskou spoločnosťou, za základ celkového čistého ročného obratu v predchádzajúcom kalendárnom roku sa použije hrubý príjem z konsolidovanej závierky materskej spoločnosti,
+> 3. 10 % celkového čistého ročného obratu obchodníka s cennými papiermi alebo zahraničného obchodníka s cennými papiermi vrátane hrubého príjmu pozostávajúceho z výnosov z úrokov a podobných výnosov, kladných výnosov z akcií a iných cenných papierov s pohyblivým výnosom alebo pevným výnosom a výnosov z provízií alebo poplatkov podľa osobitného predpisu110ea) v predchádzajúcom kalendárnom roku, ak ide o nedodržanie niektorej z podmienok podľa § 71, § 71d až 71dd, § 74b až 74d; ak je obchodník s cennými papiermi dcérskou spoločnosťou, za základ celkového čistého ročného obratu v predchádzajúcom kalendárnom roku sa použije hrubý príjem z konsolidovanej závierky materskej spoločnosti,
 >
 > f) obmedziť alebo pozastaviť obchodníkovi s cennými papiermi alebo zahraničnému obchodníkovi s cennými papiermi výkon niektorej z povolených činností,
 >
@@ -122,7 +120,7 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > x) uložiť obchodníkovi s cennými papiermi povinnosť vykonať zmeny v organizačnej štruktúre obchodníka s cennými papiermi a výkone jeho činností,
 >
-> y) uložiť obchodníkovi s cennými papiermi povinnosť predložiť rezolučnej rade všetky informácie, ktoré sú potrebné na aktualizáciu plánu riešenia krízových situácií obchodníka s cennými papiermi alebo prípravu rezolučného konania a vykonanie ocenenia aktív a záväzkov obchodníkovi s cennými papiermi podľa osobitného predpisu,⁴⁷ⁱ)
+> y) uložiť obchodníkovi s cennými papiermi povinnosť predložiť rezolučnej rade všetky informácie, ktoré sú potrebné na aktualizáciu plánu riešenia krízových situácií obchodníka s cennými papiermi alebo prípravu rezolučného konania a vykonanie ocenenia aktív a záväzkov obchodníkovi s cennými papiermi podľa osobitného predpisu,47i)
 >
 > z) pozastaviť uvádzanie na trh alebo predaj finančných nástrojov alebo štruktúrovaných vkladov, ak obchodník s cennými papiermi nezaviedol účinný proces schvaľovania produktov alebo iným spôsobom nesplnil povinnosti podľa § 71m a 71n,
 >
@@ -134,25 +132,19 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > ad) uložiť obchodníkovi s cennými papiermi povinnosť zverejniť dodatočné informácie určené Národnou bankou Slovenska,
 >
-> ae) obmedziť alebo zakázať rozdeľovanie výnosov alebo vyplácanie úrokov akcionárom obchodníka s cennými papiermi alebo držiteľom nástrojov dodatočného kapitálu Tier 1, ak sa na toto obmedzenie alebo zákaz nevzťahuje osobitný predpis,⁴⁷ⁱ)
+> ae) obmedziť alebo zakázať rozdeľovanie výnosov alebo vyplácanie úrokov akcionárom obchodníka s cennými papiermi alebo držiteľom nástrojov dodatočného kapitálu Tier 1, ak sa na toto obmedzenie alebo zákaz nevzťahuje osobitný predpis,47i)
 >
 > af) uložiť obchodníkovi s cennými papiermi povinnosť splniť osobitné požiadavky na likviditu podľa § 74g,
 >
 > ag) uložiť obchodníkovi s cennými papiermi povinnosť znížiť riziko bezpečnosti sietí a informačných systémov s cieľom zabezpečiť dôveryhodnosť, integritu a dostupnosť ich procesov, údajov a aktív,
 >
-> ah) uložiť obchodníkovi s cennými papiermi povinnosť znížiť expozície voči centrálnej protistrane alebo opätovne preskupiť expozície na všetkých svojich zúčtovacích účtoch v súlade s osobitným predpisom,⁵⁶ᵃᶜᵃᵇᵃ) ak podľa Národnej banky Slovenska existuje nadmerné riziko koncentrácie vyplývajúce z expozícií voči tejto centrálnej protistrane.
+> ah) uložiť obchodníkovi s cennými papiermi povinnosť znížiť expozície voči centrálnej protistrane alebo opätovne preskupiť expozície na všetkých svojich zúčtovacích účtoch v súlade s osobitným predpisom,[56acaba] ak podľa Národnej banky Slovenska existuje nadmerné riziko koncentrácie vyplývajúce z expozícií voči tejto centrálnej protistrane.
 >
-> (2)
+> (2) Ak Národná banka Slovenska zistí nedostatky v činnosti centrálneho depozitára spočívajúce v nedodržiavaní podmienok určených v povolení na činnosť, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených centrálnemu depozitárovi, alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných predpisov110e) alebo iných všeobecne záväzných právnych predpisov a právne záväzných aktov Európskej únie, ktoré sa vzťahujú na výkon činností centrálneho depozitára, môže Národná banka Slovenska uložiť sankcie podľa odseku 1 písm. a), c), h) až k) a podľa osobitného predpisu.110la)
 >
-> Ak Národná banka Slovenska zistí nedostatky v činnosti centrálneho depozitára spočívajúce v nedodržiavaní podmienok určených v povolení na činnosť, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených centrálnemu depozitárovi, alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných predpisov¹¹⁰ᵉ) alebo iných všeobecne záväzných právnych predpisov a právne záväzných aktov Európskej únie, ktoré sa vzťahujú na výkon činností centrálneho depozitára, môže Národná banka Slovenska uložiť sankcie podľa odseku 1 písm. a), c), h) až k) a podľa osobitného predpisu.¹¹⁰ˡᵃ)
+> (3) Ak Národná banka Slovenska zistí nedostatky v činnosti poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2, ktoré spočívajú v nedodržiavaní podmienok určených v jemu udelenom povolení, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených poskytovateľovi služieb vykazovania údajov alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných zákonov alebo iných všeobecne záväzných právnych predpisov, ktoré sa vzťahujú na výkon činnosti poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2, môže Národná banka Slovenska uložiť sankcie uvedené v odseku 1 písm. a) až e) a h) až ag) alebo pozastaviť činnosť alebo odňať povolenie pre tohto poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2. Ak Národná banka Slovenska zistí nedostatky v činnosti osôb, na ktoré sa vzťahujú povinnosti a zákazy podľa osobitného predpisu110ja) spočívajúce v porušení ustanovení osobitných predpisov,110m) môže Národná banka Slovenska uložiť sankcie v rozsahu a za podmienok podľa osobitných predpisov.110n)
 >
-> (3)
->
-> Ak Národná banka Slovenska zistí nedostatky v činnosti poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2, ktoré spočívajú v nedodržiavaní podmienok určených v jemu udelenom povolení, v nedodržiavaní podmienok alebo povinností vyplývajúcich z iných rozhodnutí Národnej banky Slovenska uložených poskytovateľovi služieb vykazovania údajov alebo v nedodržiavaní alebo v obchádzaní iných ustanovení tohto zákona, osobitných zákonov alebo iných všeobecne záväzných právnych predpisov, ktoré sa vzťahujú na výkon činnosti poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2, môže Národná banka Slovenska uložiť sankcie uvedené v odseku 1 písm. a) až e) a h) až ag) alebo pozastaviť činnosť alebo odňať povolenie pre tohto poskytovateľa služieb vykazovania údajov podľa § 79b ods. 2. Ak Národná banka Slovenska zistí nedostatky v činnosti osôb, na ktoré sa vzťahujú povinnosti a zákazy podľa osobitného predpisu¹¹⁰ʲᵃ) spočívajúce v porušení ustanovení osobitných predpisov,¹¹⁰ᵐ) môže Národná banka Slovenska uložiť sankcie v rozsahu a za podmienok podľa osobitných predpisov.¹¹⁰ⁿ)
->
-> (4)
->
-> Ak Národná banka Slovenska zistí nedostatky v činnosti emitenta cenných papierov, vyhlasovateľa verejnej ponuky cenných papierov, osoby žiadajúcej o prijatie na obchodovanie na regulovanom trhu, osoby s riadiacou zodpovednosťou u emitenta a osoby s ňou spriaznenou, ratingovej agentúry alebo vyhlasovateľa verejnej ponuky majetkových hodnôt spočívajúce v porušení povinností uložených týmto zákonom alebo v obchádzaní iných ustanovení tohto zákona alebo osobitných zákonov upravujúcich povinnosti kontrolovaných subjektov,¹¹¹) právne záväzných aktov Európskej únie upravujúcich činnosť emitenta alebo iných všeobecne záväzných právnych predpisov upravujúcich činnosť emitenta, môže Národná banka Slovenska
+> (4) Ak Národná banka Slovenska zistí nedostatky v činnosti emitenta cenných papierov, vyhlasovateľa verejnej ponuky cenných papierov, osoby žiadajúcej o prijatie na obchodovanie na regulovanom trhu, osoby s riadiacou zodpovednosťou u emitenta a osoby s ňou spriaznenou, ratingovej agentúry alebo vyhlasovateľa verejnej ponuky majetkových hodnôt spočívajúce v porušení povinností uložených týmto zákonom alebo v obchádzaní iných ustanovení tohto zákona alebo osobitných zákonov upravujúcich povinnosti kontrolovaných subjektov,111) právne záväzných aktov Európskej únie upravujúcich činnosť emitenta alebo iných všeobecne záväzných právnych predpisov upravujúcich činnosť emitenta, môže Národná banka Slovenska
 >
 > a) uložiť emitentovi, vyhlasovateľovi verejnej ponuky cenných papierov, osobe žiadajúcej o prijatie na obchodovanie na regulovanom trhu, osobe s riadiacou zodpovednosťou u emitenta a osobe s ňou spriaznenou a vyhlasovateľovi verejnej ponuky majetkových hodnôt sankcie podľa odseku 1 písm. a) e) a i),
 >
@@ -160,17 +152,15 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > c) zakázať emitentovi cenných papierov, vyhlasovateľovi verejnej ponuky cenných papierov alebo vyhlasovateľovi verejnej ponuky majetkových hodnôt vydávanie cenných papierov alebo predaj majetkových hodnôt,
 >
-> d) prijať opatrenia podľa osobitných predpisov,¹¹¹ᵃ)
+> d) prijať opatrenia podľa osobitných predpisov,111a)
 >
 > e) uložiť ratingovej agentúre sankcie podľa odseku 1 písm. e),
 >
-> f) uložiť sankcie v rozsahu a za podmienok podľa osobitného predpisu,¹¹¹ᵇ)
+> f) uložiť sankcie v rozsahu a za podmienok podľa osobitného predpisu,111b)
 >
 > g) pozastaviť skúmanie prospektu alebo obmedziť verejnú ponuku alebo prijatie cenných papierov na regulovaný trh.
 >
-> (5)
->
-> Ak Národná banka Slovenska zistí nedostatky v činnosti navrhovateľa ponuky na prevzatie, konkurenčnej ponuky na prevzatie, povinnej ponuky na prevzatie a uplatňovateľa práva výkupu spočívajúce v porušení povinností uložených týmto zákonom alebo v obchádzaní iných ustanovení tohto zákona alebo osobitných zákonov upravujúcich ich povinnosti,¹¹¹) môže
+> (5) Ak Národná banka Slovenska zistí nedostatky v činnosti navrhovateľa ponuky na prevzatie, konkurenčnej ponuky na prevzatie, povinnej ponuky na prevzatie a uplatňovateľa práva výkupu spočívajúce v porušení povinností uložených týmto zákonom alebo v obchádzaní iných ustanovení tohto zákona alebo osobitných zákonov upravujúcich ich povinnosti,111) môže
 >
 > a) uložiť sankcie podľa odseku 1 písm. a), e) a i),
 >
@@ -180,17 +170,11 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > d) uložiť členom štatutárnych orgánov cieľovej spoločnosti sankcie podľa odseku 7.
 >
-> (6)
+> (6) Ak Národná banka Slovenska zistí porušenie tohto zákona fondom, môže navrhnúť odvolanie členov orgánov fondu zodpovedných za zistené nedostatky alebo uložiť sankcie podľa odseku 1 písm. a), c), h) a i). Orgán fondu alebo osoba, ktorá ich vymenovala alebo zvolila, je povinná návrhu vyhovieť bezodkladne.
 >
-> Ak Národná banka Slovenska zistí porušenie tohto zákona fondom, môže navrhnúť odvolanie členov orgánov fondu zodpovedných za zistené nedostatky alebo uložiť sankcie podľa odseku 1 písm. a), c), h) a i). Orgán fondu alebo osoba, ktorá ich vymenovala alebo zvolila, je povinná návrhu vyhovieť bezodkladne.
+> (7) Národná banka Slovenska môže uložiť členovi štatutárneho orgánu alebo členovi dozornej rady obchodníka s cennými papiermi alebo centrálneho depozitára, vedúcemu pobočky zahraničného obchodníka s cennými papiermi a jeho zástupcovi, nútenému správcovi, zástupcovi núteného správcu, prokuristovi, zamestnancovi zodpovednému za výkon vnútornej kontroly alebo vedúcemu zamestnancovi51) obchodníka s cennými papiermi alebo centrálneho depozitára alebo členovi štatutárneho orgánu, členovi dozorného orgánu alebo vedúcemu zamestnancovi finančnej holdingovej spoločnosti alebo zmiešanej finančnej holdingovej spoločnosti podľa § 143c ods. 1 písm. b) až e) alebo investičnej holdingovej spoločnosti za porušenie povinností, ktoré im vyplývajú z tohto zákona alebo z iných všeobecne záväzných právnych predpisov vzťahujúcich sa na výkon investičných služieb na individuálnom základe, na konsolidovanom základe a v rámci finančného konglomerátu, zo stanov obchodníka s cennými papiermi alebo centrálneho depozitára, alebo za porušenie podmienok alebo povinností uložených rozhodnutím vydaným Národnou bankou Slovenska pokutu až do výšky podľa odseku 1 písm. e) alebo mu uloží dočasný zákaz a pri opakovanom závažnom porušení trvalý zákaz vykonávania funkcie člena riadiaceho orgánu. Osobu, ktorá právoplatným uložením dočasného zákazu alebo trvalého zákazu vykonávania funkcie člena riadiaceho orgánu alebo pokuty prestala byť dôveryhodnou osobou podľa § 8 písm. b), je obchodník s cennými papiermi, zahraničný obchodník s cennými papiermi, finančná holdingová spoločnosť, zmiešaná finančná holdingová spoločnosť podľa § 143c ods. 1 písm. b) až e) alebo investičná holdingová spoločnosť alebo centrálny depozitár povinný bezodkladne odvolať z funkcie.
 >
-> (7)
->
-> Národná banka Slovenska môže uložiť členovi štatutárneho orgánu alebo členovi dozornej rady obchodníka s cennými papiermi alebo centrálneho depozitára, vedúcemu pobočky zahraničného obchodníka s cennými papiermi a jeho zástupcovi, nútenému správcovi obchodníka s cennými papiermi, zástupcovi núteného správcu obchodníka s cennými papiermi, prokuristovi, zamestnancovi zodpovednému za výkon vnútornej kontroly alebo vedúcemu zamestnancovi⁵¹) obchodníka s cennými papiermi alebo centrálneho depozitára alebo členovi štatutárneho orgánu, členovi dozorného orgánu alebo vedúcemu zamestnancovi finančnej holdingovej spoločnosti alebo zmiešanej finančnej holdingovej spoločnosti podľa § 143c ods. 1 písm. b) až e) alebo investičnej holdingovej spoločnosti za porušenie povinností, ktoré im vyplývajú z tohto zákona alebo z iných všeobecne záväzných právnych predpisov vzťahujúcich sa na výkon investičných služieb na individuálnom základe, na konsolidovanom základe a v rámci finančného konglomerátu, zo stanov obchodníka s cennými papiermi alebo centrálneho depozitára, alebo za porušenie podmienok alebo povinností uložených rozhodnutím vydaným Národnou bankou Slovenska pokutu až do výšky podľa odseku 1 písm. e) alebo mu uloží dočasný zákaz a pri opakovanom závažnom porušení trvalý zákaz vykonávania funkcie člena riadiaceho orgánu. Osobu, ktorá právoplatným uložením dočasného zákazu alebo trvalého zákazu vykonávania funkcie člena riadiaceho orgánu alebo pokuty prestala byť dôveryhodnou osobou podľa § 8 písm. b), je obchodník s cennými papiermi, zahraničný obchodník s cennými papiermi, finančná holdingová spoločnosť, zmiešaná finančná holdingová spoločnosť podľa § 143c ods. 1 písm. b) až e) alebo investičná holdingová spoločnosť alebo centrálny depozitár povinný bezodkladne odvolať z funkcie.
->
-> (8)
->
-> Opatreniami na ozdravenie obchodníka s cennými papiermi sa rozumie
+> (8) Opatreniami na ozdravenie obchodníka s cennými papiermi sa rozumie
 >
 > a) predloženie ozdravného programu, ktorý musí obsahovať
 >
@@ -200,7 +184,7 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > 3. iné informácie, ktoré Národná banka Slovenska považuje za nevyhnutné,
 >
-> b) obmedzenie alebo pozastavenie vyplácania dividend,¹¹²) tantiém¹¹³) a iných podielov na zisku, odmien a nepeňažných plnení akcionárom, členom predstavenstva, členom dozorného orgánu a zamestnancom,
+> b) obmedzenie alebo pozastavenie vyplácania dividend,112) tantiém113) a iných podielov na zisku, odmien a nepeňažných plnení akcionárom, členom predstavenstva, členom dozorného orgánu a zamestnancom,
 >
 > c) obmedzenie alebo pozastavenie zvyšovania miezd členom predstavenstva, členom dozornej rady a všetkým zamestnancom obchodníka s cennými papiermi,
 >
@@ -210,95 +194,55 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > f) predloženie analýzy nedostatkov v činnosti obchodníka s cennými papiermi a záväzného plánu vrátane časového harmonogramu prijatia opatrení na dosiahnutie súladu s ustanoveniami tohto zákona, právne záväzných aktov Európskej únie, ktoré sa vzťahujú na výkon investičných služieb a činností a iných všeobecne záväzných právnych predpisov, ktoré sa vzťahujú na výkon investičných služieb a činností.
 >
-> (9)
+> (9) Národná banka Slovenska je povinná vyzvať obchodníka s cennými papiermi, aby prijal opatrenia na jeho ozdravenie, ak obchodník s cennými papiermi neplní povinnosti podľa § 74.
 >
-> Národná banka Slovenska je povinná vyzvať obchodníka s cennými papiermi, aby prijal opatrenia na jeho ozdravenie, ak obchodník s cennými papiermi neplní povinnosti podľa § 74.
+> (10) Predstavenstvo obchodníka s cennými papiermi, ktorý neplní povinnosti podľa § 74, je povinné predložiť Národnej banke Slovenska ozdravný program do 30 dní od zistenia tejto skutočnosti. Ozdravný program musí schváliť predstavenstvo a dozorná rada obchodníka s cennými papiermi. Národná banka Slovenska je povinná do desiatich dní od prijatia záväzného ozdravného programu tento schváliť alebo zamietnuť. Ak Národná banka Slovenska v tejto lehote predložený ozdravný program nezamietne, považuje sa ozdravný program za schválený.
 >
-> (10)
+> (11) Ak pominuli dôvody, pre ktoré bol obchodníkovi s cennými papiermi, zahraničnému obchodníkovi s cennými papiermi alebo centrálnemu depozitárovi obmedzený alebo pozastavený výkon niektorej z povolených činností, Národná banka Slovenska písomne oznámi túto skutočnosť obchodníkovi s cennými papiermi, zahraničnému obchodníkovi s cennými papiermi alebo centrálnemu depozitárovi.
 >
-> Predstavenstvo obchodníka s cennými papiermi, ktorý neplní povinnosti podľa § 74, je povinné predložiť Národnej banke Slovenska ozdravný program do 30 dní od zistenia tejto skutočnosti. Ozdravný program musí schváliť predstavenstvo a dozorná rada obchodníka s cennými papiermi. Národná banka Slovenska je povinná do desiatich dní od prijatia záväzného ozdravného programu tento schváliť alebo zamietnuť. Ak Národná banka Slovenska v tejto lehote predložený ozdravný program nezamietne, považuje sa ozdravný program za schválený.
+> (12) Ak Národná banka Slovenska zistí porušenie tohto zákona fyzickou osobou alebo právnickou osobou, ktorá nie je obchodníkom s cennými papiermi alebo finančnou inštitúciou, je oprávnená uložiť tejto osobe pokutu až do výšky podľa odseku 25, alebo uloží povinnosť uhradiť náhradu, ktorá sa rovná hodnote majetkového prospechu, tej osobe, na ktorej úkor sa majetkový prospech získal. Uloží im aj opatrenie na odstránenie a nápravu protiprávneho stavu. Ak Národná banka Slovenska zistí, že fyzická osoba alebo právnická osoba vykonáva bez povolenia činnosti, na ktoré je potrebné povolenie podľa tohto zákona, je oprávnená uložiť fyzickej osobe alebo právnickej osobe podľa závažnosti a miery zavinenia sankcie podľa odseku 1 písm. d) a odseku 25 a oznámi túto skutočnosť orgánu činnému v trestnom konaní.
 >
-> (11)
+> (13) Uložením sankcií podľa odsekov 1 až 7 alebo odseku 12 nie je dotknutá zodpovednosť podľa iných právnych predpisov.114)
 >
-> Ak pominuli dôvody, pre ktoré bol obchodníkovi s cennými papiermi, zahraničnému obchodníkovi s cennými papiermi alebo centrálnemu depozitárovi obmedzený alebo pozastavený výkon niektorej z povolených činností, Národná banka Slovenska písomne oznámi túto skutočnosť obchodníkovi s cennými papiermi, zahraničnému obchodníkovi s cennými papiermi alebo centrálnemu depozitárovi.
+> (14) Sankcie podľa odsekov 1 až 12 a 15 až 34 možno ukladať súbežne a opakovane. Uložená pokuta je splatná do 30 dní odo dňa právoplatnosti rozhodnutia o uložení pokuty. Pokuty sú príjmom štátneho rozpočtu.
 >
-> (12)
+> (15) Opatrenia na nápravu a pokuty možno uložiť do troch rokov od zistenia nedostatkov, najneskôr však do desiatich rokov od ich vzniku. Premlčacie lehoty podľa prvej vety sa prerušujú, keď nastala skutočnosť zakladajúca prerušenie lehoty podľa osobitného zákona,114ab) pričom od prerušenia premlčania začína plynúť nová premlčacia lehota. Nedostatky v činnosti obchodníka s cennými papiermi, pobočky zahraničného obchodníka s cennými papiermi, centrálneho depozitára alebo inej osoby, nad ktorou sa vykonáva dohľad podľa tohto zákona, uvedené v protokole o vykonanom dohľade na mieste sa považujú za zistené odo dňa skončenia príslušného dohľadu na mieste podľa osobitného zákona.114aa)
 >
-> Ak Národná banka Slovenska zistí porušenie tohto zákona fyzickou osobou alebo právnickou osobou, ktorá nie je obchodníkom s cennými papiermi alebo finančnou inštitúciou, je oprávnená uložiť tejto osobe pokutu až do výšky podľa odseku 25, alebo uloží povinnosť uhradiť náhradu, ktorá sa rovná hodnote majetkového prospechu, tej osobe, na ktorej úkor sa majetkový prospech získal. Uloží im aj opatrenie na odstránenie a nápravu protiprávneho stavu. Ak Národná banka Slovenska zistí, že fyzická osoba alebo právnická osoba vykonáva bez povolenia činnosti, na ktoré je potrebné povolenie podľa tohto zákona, je oprávnená uložiť fyzickej osobe alebo právnickej osobe podľa závažnosti a miery zavinenia sankcie podľa odseku 1 písm. d) a odseku 25 a oznámi túto skutočnosť orgánu činnému v trestnom konaní.
+> (16) Na nútenú správu nad centrálnym depozitárom sa primerane vzťahujú ustanovenia osobitného zákona o nútenej správe nad bankou.114a)
 >
-> (13)
+> (17) Národná banka Slovenska je oprávnená aj mimo konania o uložení sankcie prerokovať nedostatky v činnosti obchodníka s cennými papiermi, zahraničného obchodníka s cennými papiermi alebo centrálneho depozitára s členmi predstavenstva obchodníka s cennými papiermi alebo centrálneho depozitára, s vedúcim pobočky zahraničného obchodníka s cennými papiermi, s členmi dozornej rady obchodníka s cennými papiermi alebo centrálneho depozitára, s vedúcimi zamestnancami51) alebo so zamestnancami zodpovednými za výkon vnútornej kontroly, ktorí sú povinní poskytnúť Národnej banke Slovenska ňou požadovanú súčinnosť.
 >
-> Uložením sankcií podľa odsekov 1 až 7 alebo odseku 12 nie je dotknutá zodpovednosť podľa iných právnych predpisov.¹¹⁴)
+> (18) O každej sankcii podľa odseku 1 udelenej zahraničnému obchodníkovi s cennými papiermi Národná banka Slovenska bezodkladne informuje príslušný orgán dohľadu v štáte sídla zahraničného obchodníka s cennými papiermi.
 >
-> (14)
+> (19) Sankcie podľa tohto zákona možno uložiť aj za porušenie právne záväzných aktov Európskej únie upravujúcich činnosť dohliadaných subjektov.
 >
-> Sankcie podľa odsekov 1 až 12 a 15 až 34 možno ukladať súbežne a opakovane. Uložená pokuta je splatná do 30 dní odo dňa právoplatnosti rozhodnutia o uložení pokuty. Pokuty sú príjmom štátneho rozpočtu.
+> (20) Za duplicitnú informáciu sa považuje akákoľvek informácia, ktorú Národná banka Slovenska môže zostaviť alebo ktorú obchodník s cennými papiermi alebo zahraničný obchodník s cennými papiermi už poskytol Národnej banke Slovenska v inom formáte alebo stupni podrobnosti, a ak tento iný formát alebo stupeň podrobnosti nebráni Národnej banke Slovenska zostaviť informáciu v rovnakej kvalite a spoľahlivosti, ako by mala informácia zostavená na základe dodatočnej informácie.
 >
-> (15)
->
-> Opatrenia na nápravu a pokuty možno uložiť do troch rokov od zistenia nedostatkov, najneskôr však do desiatich rokov od ich vzniku. Premlčacie lehoty podľa prvej vety sa prerušujú, keď nastala skutočnosť zakladajúca prerušenie lehoty podľa osobitného zákona,¹¹⁴ᵃᵇ) pričom od prerušenia premlčania začína plynúť nová premlčacia lehota. Nedostatky v činnosti obchodníka s cennými papiermi, pobočky zahraničného obchodníka s cennými papiermi, centrálneho depozitára alebo inej osoby, nad ktorou sa vykonáva dohľad podľa tohto zákona, uvedené v protokole o vykonanom dohľade na mieste sa považujú za zistené odo dňa skončenia príslušného dohľadu na mieste podľa osobitného zákona.¹¹⁴ᵃᵃ)
->
-> (16)
->
-> Na nútenú správu nad centrálnym depozitárom sa primerane vzťahujú ustanovenia osobitného zákona o nútenej správe nad bankou.¹¹⁴ᵃ)
->
-> (17)
->
-> Národná banka Slovenska je oprávnená aj mimo konania o uložení sankcie prerokovať nedostatky v činnosti obchodníka s cennými papiermi, zahraničného obchodníka s cennými papiermi alebo centrálneho depozitára s členmi predstavenstva obchodníka s cennými papiermi alebo centrálneho depozitára, s vedúcim pobočky zahraničného obchodníka s cennými papiermi, s členmi dozornej rady obchodníka s cennými papiermi alebo centrálneho depozitára, s vedúcimi zamestnancami⁵¹) alebo so zamestnancami zodpovednými za výkon vnútornej kontroly, ktorí sú povinní poskytnúť Národnej banke Slovenska ňou požadovanú súčinnosť.
->
-> (18)
->
-> O každej sankcii podľa odseku 1 udelenej zahraničnému obchodníkovi s cennými papiermi Národná banka Slovenska bezodkladne informuje príslušný orgán dohľadu v štáte sídla zahraničného obchodníka s cennými papiermi.
->
-> (19)
->
-> Sankcie podľa tohto zákona možno uložiť aj za porušenie právne záväzných aktov Európskej únie upravujúcich činnosť dohliadaných subjektov.
->
-> (20)
->
-> Za duplicitnú informáciu sa považuje akákoľvek informácia, ktorú Národná banka Slovenska môže zostaviť alebo ktorú obchodník s cennými papiermi alebo zahraničný obchodník s cennými papiermi už poskytol Národnej banke Slovenska v inom formáte alebo stupni podrobnosti, a ak tento iný formát alebo stupeň podrobnosti nebráni Národnej banke Slovenska zostaviť informáciu v rovnakej kvalite a spoľahlivosti, ako by mala informácia zostavená na základe dodatočnej informácie.
->
-> (21)
->
-> Národná banka Slovenska poskytne raz ročne Európskemu orgánu dohľadu (Európskemu orgánu pre cenné papiere a trhy) súhrnné informácie týkajúce sa administratívnych opatrení a sankcií za porušenie
+> (21) Národná banka Slovenska poskytne raz ročne Európskemu orgánu dohľadu (Európskemu orgánu pre cenné papiere a trhy) súhrnné informácie týkajúce sa administratívnych opatrení a sankcií za porušenie
 >
 > a) zákazu manipulácie s trhom alebo zákazu využívania dôverných informácií,
 >
-> b) ustanovení tohto zákona alebo osobitného predpisu¹¹⁴ᵇ) týkajúcich sa poskytovania investičných služieb alebo činnosti regulovaných trhov alebo mnohostranných obchodných systémov.
+> b) ustanovení tohto zákona alebo osobitného predpisu114b) týkajúcich sa poskytovania investičných služieb alebo činnosti regulovaných trhov alebo mnohostranných obchodných systémov.
 >
-> (22)
+> (22) Ak Národná banka Slovenska podľa osobitného predpisu54) zverejní administratívne opatrenie alebo sankciu týkajúcu sa záležitostí podľa odseku 21, bezodkladne oznámi túto skutočnosť Európskemu orgánu dohľadu (Európskemu orgánu pre cenné papiere a trhy).
 >
-> Ak Národná banka Slovenska podľa osobitného predpisu⁵⁴) zverejní administratívne opatrenie alebo sankciu týkajúcu sa záležitostí podľa odseku 21, bezodkladne oznámi túto skutočnosť Európskemu orgánu dohľadu (Európskemu orgánu pre cenné papiere a trhy).
+> (23) Ak Národná banka Slovenska zistí porušenie ustanovení osobitných predpisov,114c) je oprávnená uložiť právnickej osobe alebo fyzickej osobe sankcie podľa § 144 ods. 1 písm. a), c), e) a i).
 >
-> (23)
+> (24) Ak obchodník s cennými papiermi alebo pobočka zahraničného obchodníka s cennými papiermi informuje114d) Národnú banku Slovenska o výsledku stresových testov, ktorý bude zodpovedať prekročeniu požiadaviek na vlastné zdroje voči korelačnému obchodnému portfóliu, Národná banka Slovenska môže určiť požiadavku na vlastné zdroje krytia špecifického rizika pre korelačné obchodné portfólio.
 >
-> Ak Národná banka Slovenska zistí porušenie ustanovení osobitných predpisov,¹¹⁴ᶜ) je oprávnená uložiť právnickej osobe alebo fyzickej osobe sankcie podľa § 144 ods. 1 písm. a), c), e) a i).
+> (25) Za porušenie ustanovení § 54 ods. 8, § 55 ods. 2 a § 70 môže Národná banka Slovenska uložiť pokutu
 >
-> (24)
->
-> Ak obchodník s cennými papiermi alebo pobočka zahraničného obchodníka s cennými papiermi informuje¹¹⁴ᵈ) Národnú banku Slovenska o výsledku stresových testov, ktorý bude zodpovedať prekročeniu požiadaviek na vlastné zdroje voči korelačnému obchodnému portfóliu, Národná banka Slovenska môže určiť požiadavku na vlastné zdroje krytia špecifického rizika pre korelačné obchodné portfólio.
->
-> (25)
->
-> Za porušenie ustanovení § 54 ods. 8, § 55 ods. 2 a § 70 môže Národná banka Slovenska uložiť pokutu
->
-> a) do 10 % celkového čistého ročného obratu v predchádzajúcom kalendárnom roku vrátane hrubého príjmu pozostávajúceho z výnosov z úrokov a podobných výnosov, kladných výnosov z akcií a iných cenných papierov s pohyblivým výnosom alebo pevným výnosom a výnosov z provízií alebo poplatkov podľa osobitného predpisu,¹¹⁰ᵉᵃ) ak ide o právnickú osobu; ak je právnická osoba dcérskou spoločnosťou, za základ celkového čistého ročného obratu v predchádzajúcom kalendárnom roku sa použije hrubý príjem z konsolidovanej závierky materskej spoločnosti,
+> a) do 10 % celkového čistého ročného obratu v predchádzajúcom kalendárnom roku vrátane hrubého príjmu pozostávajúceho z výnosov z úrokov a podobných výnosov, kladných výnosov z akcií a iných cenných papierov s pohyblivým výnosom alebo pevným výnosom a výnosov z provízií alebo poplatkov podľa osobitného predpisu,110ea) ak ide o právnickú osobu; ak je právnická osoba dcérskou spoločnosťou, za základ celkového čistého ročného obratu v predchádzajúcom kalendárnom roku sa použije hrubý príjem z konsolidovanej závierky materskej spoločnosti,
 >
 > b) do 5 000 000 eur, ak ide o fyzickú osobu, alebo
 >
 > c) do dvojnásobku sumy obohatenia vyplývajúcej z porušenia týchto ustanovení, ak je túto sumu možné určiť.
 >
-> (26)
+> (26) Informácie o opatreniach na nápravu a pokutách podľa odsekov 1, 7, 12, 25, § 145 ods. 1, § 145a ods. 1 a 2 a § 146 ods. 1, Národná banka Slovenska zverejňuje na svojom webovom sídle najmenej počas piatich rokov,114e) a to bezodkladne potom ako je obchodník s cennými papiermi, pobočka zahraničného obchodníka s cennými papiermi, zmiešaná finančná holdingová spoločnosť alebo osoba o uložení opatrenia na nápravu alebo o pokute informovaná.
 >
-> Informácie o opatreniach na nápravu a pokutách podľa odsekov 1, 7, 12, 25, § 145 ods. 1, § 145a ods. 1 a 2 a § 146 ods. 1, Národná banka Slovenska zverejňuje na svojom webovom sídle najmenej počas piatich rokov,¹¹⁴ᵉ) a to bezodkladne potom ako je obchodník s cennými papiermi, pobočka zahraničného obchodníka s cennými papiermi, zmiešaná finančná holdingová spoločnosť alebo osoba o uložení opatrenia na nápravu alebo o pokute informovaná.
+> (27) Národná banka Slovenska podľa odseku 26 zverejňuje najmä informácie o druhu uloženého opatrenia na nápravu a pokute, povahe porušenia, meno a priezvisko, adresa trvalého pobytu alebo obchodné meno, sídlo a identifikačné číslo osoby, ktorej opatrenie na nápravu alebo pokuta boli uložené. Ak je proti rozhodnutiu o uloženom opatrení zverejnenému podľa prvej vety podaný opravný prostriedok, Národná banka Slovenska uvedie túto informáciu súčasne so zverejnením podľa prvej vety alebo bezodkladne po podaní opravného prostriedku, ak je podaný po zverejnení podľa prvej vety a následne zverejňuje informácie o výsledku konania o opravnom prostriedku. Národná banka Slovenska zverejní aj každé rozhodnutie, ktorým sa ruší opatrenie na nápravu alebo pokuta. Tieto informácie sa zverejňujú v súlade s osobitnými predpismi.114f)
 >
-> (27)
->
-> Národná banka Slovenska podľa odseku 26 zverejňuje najmä informácie o druhu uloženého opatrenia na nápravu a pokute, povahe porušenia, meno a priezvisko, adresa trvalého pobytu alebo obchodné meno, sídlo a identifikačné číslo osoby, ktorej opatrenie na nápravu alebo pokuta boli uložené. Ak je proti rozhodnutiu o uloženom opatrení zverejnenému podľa prvej vety podaný opravný prostriedok, Národná banka Slovenska uvedie túto informáciu súčasne so zverejnením podľa prvej vety alebo bezodkladne po podaní opravného prostriedku, ak je podaný po zverejnení podľa prvej vety a následne zverejňuje informácie o výsledku konania o opravnom prostriedku. Národná banka Slovenska zverejní aj každé rozhodnutie, ktorým sa ruší opatrenie na nápravu alebo pokuta. Tieto informácie sa zverejňujú v súlade s osobitnými predpismi.¹¹⁴ᶠ)
->
-> (28)
->
-> Ak Národná banka Slovenska považuje zverejnenie identifikačných údajov právnických osôb alebo osobných údajov fyzických osôb na základe individuálneho posúdenia za neprimerané alebo ak zverejnenie podľa odseku 27 by mohlo ohroziť stabilitu finančných trhov alebo prebiehajúce vyšetrovanie,¹¹⁴ᵍ) je povinná
+> (28) Ak Národná banka Slovenska považuje zverejnenie identifikačných údajov právnických osôb alebo osobných údajov fyzických osôb na základe individuálneho posúdenia za neprimerané alebo ak zverejnenie podľa odseku 27 by mohlo ohroziť stabilitu finančných trhov alebo prebiehajúce vyšetrovanie,114g) je povinná
 >
 > a) odložiť zverejnenie informácie podľa odseku 27 až dovtedy, kým pominú dôvody na nezverejnenie,
 >
@@ -310,39 +254,25 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > 2. primeranosť zverejnenia informácií podľa odseku 27 vo vzťahu k závažnosti porušenia.
 >
-> (29)
->
-> Informácie o uložených opatreniach na nápravu a pokutách podľa odseku 27 za nedodržanie prudenciálnych požiadaviek na obchodníkov s cennými papiermi podľa tohto zákona a osobitného predpisu⁵⁰ᶜᵇ) sa zverejnia anonymne, ak ide o
+> (29) Informácie o uložených opatreniach na nápravu a pokutách podľa odseku 27 za nedodržanie prudenciálnych požiadaviek na obchodníkov s cennými papiermi podľa tohto zákona a osobitného predpisu50cb) sa zverejnia anonymne, ak ide o
 >
 > a) fyzickú osobu a zverejnenie osobných údajov je neprimerané,
 >
-> b) odôvodnené riziko ohrozenia stability finančných trhov alebo prebiehajúceho vyšetrovania podľa osobitného predpisu,¹¹⁴ᵍ)
+> b) odôvodnené riziko ohrozenia stability finančných trhov alebo prebiehajúceho vyšetrovania podľa osobitného predpisu,114g)
 >
 > c) odôvodnené riziko spôsobenia neprimeranej škody obchodníkovi s cennými papiermi alebo fyzickým osobám alebo právnickým osobám.
 >
-> (30)
+> (30) Národná banka Slovenska je oprávnená uložiť povinnosť podľa odseku 1 písm. e) aj vtedy, ak sa finančná situácia obchodníka s cennými papiermi výrazne zhorší, ak dotknutá osoba závažným spôsobom porušila právne predpisy alebo stanovy obchodníka s cennými papiermi alebo ak sa dopustila závažných pochybení pri plnení svojich úloh.
 >
-> Národná banka Slovenska je oprávnená uložiť povinnosť podľa odseku 1 písm. e) aj vtedy, ak sa finančná situácia obchodníka s cennými papiermi výrazne zhorší, ak dotknutá osoba závažným spôsobom porušila právne predpisy alebo stanovy obchodníka s cennými papiermi alebo ak sa dopustila závažných pochybení pri plnení svojich úloh.
+> (31) Národná banka Slovenska bezodkladne po vydaní rozhodnutia podľa odseku 1 alebo po prijatí opatrenia na predchádzanie krízovej situácie114ga) alebo po doručení oznámenia114gb) zašle rozhodnutie alebo oznámenie na vedomie rezolučnej rade. Rezolučná rada je oprávnená uložiť obchodníkovi s cennými papiermi povinnosť, aby začal rokovania s prípadnými záujemcami o kúpu obchodníka s cennými papiermi pri zohľadnení podmienok ustanovených v osobitnom predpise.114gc)
 >
-> (31)
+> (32) Národná banka Slovenska postupuje pri odložení zverejňovania a nezverejňovania informácií o sankciách podľa osobitných predpisov.114h)
 >
-> Národná banka Slovenska bezodkladne po vydaní rozhodnutia podľa odseku 1 alebo po prijatí opatrenia na predchádzanie krízovej situácie¹¹⁴ᵍᵃ) alebo po doručení oznámenia¹¹⁴ᵍᵇ) zašle rozhodnutie alebo oznámenie na vedomie rezolučnej rade. Rezolučná rada je oprávnená uložiť obchodníkovi s cennými papiermi povinnosť, aby začal rokovania s prípadnými záujemcami o kúpu obchodníka s cennými papiermi pri zohľadnení podmienok ustanovených v osobitnom predpise.¹¹⁴ᵍᶜ)
+> (33) Národná banka Slovenska postupuje pri zverejňovaní sankcií podľa osobitného predpisu.114ha)
 >
-> (32)
+> (34) Národná banka Slovenska oznámi Európskemu orgánu dohľadu (Európsky orgán pre cenné papiere a trhy) informáciu o uložení každej sankcie, ktorá nebola zverejnená podľa odseku 28 písm. c) a o každom opravnom prostriedku uplatnenom proti rozhodnutiu o uložení týchto sankcií a o rozhodnutí o opravnom prostriedku.
 >
-> Národná banka Slovenska postupuje pri odložení zverejňovania a nezverejňovania informácií o sankciách podľa osobitných predpisov.¹¹⁴ʰ)
->
-> (33)
->
-> Národná banka Slovenska postupuje pri zverejňovaní sankcií podľa osobitného predpisu.¹¹⁴ʰᵃ)
->
-> (34)
->
-> Národná banka Slovenska oznámi Európskemu orgánu dohľadu (Európsky orgán pre cenné papiere a trhy) informáciu o uložení každej sankcie, ktorá nebola zverejnená podľa odseku 28 písm. c) a o každom opravnom prostriedku uplatnenom proti rozhodnutiu o uložení týchto sankcií a o rozhodnutí o opravnom prostriedku.
->
-> (35)
->
-> Národná banka Slovenska pri určovaní druhu a výšky sankcií zohľadňuje
+> (35) Národná banka Slovenska pri určovaní druhu a výšky sankcií zohľadňuje
 >
 > a) závažnosť a trvanie porušenia,
 >
@@ -362,17 +292,11 @@ Odsek 2 stanovuje kvalitatívne požiadavky na tieto informácie: musia byť pre
 >
 > i) akékoľvek potenciálne systémové dôsledky porušenia.
 >
-> (36)
+> (36) Pri zverejňovaní sankcií za porušenie ustanovení osobitného predpisu47i) Národná banka Slovenska postupuje podľa ustanovení osobitného predpisu.114hb)
 >
-> Pri zverejňovaní sankcií za porušenie ustanovení osobitného predpisu⁴⁷ⁱ) Národná banka Slovenska postupuje podľa ustanovení osobitného predpisu.¹¹⁴ʰᵇ)
+> (37) Národná banka Slovenska oznámi Európskemu orgánu dohľadu (Európsky orgán pre bankovníctvo) informáciu o uložení každej sankcie, o každom opravnom prostriedku uplatnenom proti rozhodnutiu o uložení týchto sankcií a o rozhodnutí o opravnom prostriedku v oblasti prudenciálneho dohľadu nad obchodníkom s cennými papiermi.
 >
-> (37)
->
-> Národná banka Slovenska oznámi Európskemu orgánu dohľadu (Európsky orgán pre bankovníctvo) informáciu o uložení každej sankcie, o každom opravnom prostriedku uplatnenom proti rozhodnutiu o uložení týchto sankcií a o rozhodnutí o opravnom prostriedku v oblasti prudenciálneho dohľadu nad obchodníkom s cennými papiermi.
->
-> (38)
->
-> Sankcie podľa odseku 1 môže Národná banka Slovenska uložiť investičnej holdingovej spoločnosti, zmiešanej finančnej holdingovej spoločnosti a holdingovej spoločnosti so zmiešanou činnosťou alebo ich vrcholovému manažmentu.
+> (38) Sankcie podľa odseku 1 môže Národná banka Slovenska uložiť investičnej holdingovej spoločnosti, zmiešanej finančnej holdingovej spoločnosti a holdingovej spoločnosti so zmiešanou činnosťou alebo ich vrcholovému manažmentu.
 
 Paragraf 144, uvádzaný marginálnou rubrikou „Sankcie“, je najrozsiahlejším a najdôležitejším ustanovením celej úpravy dohľadu podľa zákona o cenných papieroch — tridsaťosem odsekov vytvára komplexný sankčný a intervenčný aparát NBS, ktorý transponuje najmä článok 70 a 71 smernice MiFID II (2014/65/EÚ) o právomociach v oblasti dohľadu, sankciách a iných opatreniach a nadväzujúce ustanovenia smernice o investičných spoločnostiach IFD (2019/2034). Štruktúra paragrafu kopíruje logiku únijnej regulácie: pre každú kategóriu dohliadaného subjektu vymedzuje skutkovú podstatu porušenia a katalóg sankcií, ktoré možno uložiť, pričom katalóg z odseku 1 (vzťahujúci sa na obchodníka s cennými papiermi) slúži ako referenčný bod, na ktorý sa pri iných kategóriách subjektov (centrálny depozitár, poskytovateľ služieb vykazovania údajov, emitenti) často odkazuje formou blanketového odkazu.
 
@@ -380,7 +304,7 @@ Odsek 1 zakladá generálnu sankčnú právomoc voči obchodníkovi s cennými p
 
 Odseky 2 a 3 rozširujú sankčnú právomoc na centrálny depozitár cenných papierov a na poskytovateľa služieb vykazovania údajov (APA, ARM, prípadne konsolidovaný obchodný pásmový systém CTP podľa nariadenia MiFIR) — v oboch prípadoch pôjde skôr o užší výber z katalógu odseku 1, primeraný povahe ich činnosti (u centrálneho depozitára najmä písmená a), c), h) až k), doplnené osobitným predpisom upravujúcim CSDR; u poskytovateľa služieb vykazovania údajov písmená a) až e) a h) až ag) plus možnosť pozastavenia činnosti alebo odňatia povolenia). Odsek 4 upravuje samostatný sankčný okruh voči emitentom cenných papierov, vyhlasovateľom verejnej ponuky, žiadateľom o prijatie na regulovaný trh, osobám s riadiacou zodpovednosťou (tzv. PDMR podľa nariadenia o zneužívaní trhu MAR) a ratingovým agentúram — tu popri peňažných sankciách pristupujú špecifické nástroje kapitálového trhu: pozastavenie alebo zákaz vydávania cenných papierov, pozastavenie skúmania prospektu, obmedzenie prijatia na regulovaný trh. Odsek 5 analogicky upravuje sankcie v procese ponuky na prevzatie (pozastavenie alebo zákaz ponuky, konkurenčnej ponuky, povinnej ponuky, uplatnenia práva výkupu — tzv. squeeze-out) a odsek 6 sankcie voči podielovým fondom (návrh na odvolanie členov orgánov fondu popri klasických sankciách).
 
-Odsek 7 zakotvuje osobnú zodpovednosť fyzických osôb vo vedení — členov predstavenstva a dozornej rady, vedúcich pobočiek, núteného správcu, prokuristov a vedúcich zamestnancov zodpovedných za vnútornú kontrolu. Popri pokute do výšky podľa odseku 1 písm. e) im NBS môže uložiť dočasný, pri opakovanom závažnom porušení trvalý zákaz vykonávania funkcie člena riadiaceho orgánu — ide o typický „fit & proper“ nástroj, ktorého uplatnenie má priamy dôsledok aj mimo sankčného konania: osoba, ktorá právoplatným rozhodnutím stratila dôveryhodnosť podľa § 8 písm. b), musí byť z funkcie bezodkladne odvolaná, a to nielen u obchodníka s cennými papiermi, ale aj vo finančnej holdingovej, zmiešanej finančnej holdingovej či investičnej holdingovej spoločnosti. Odseky 8 až 11 upravujú inštitút ozdravných opatrení — od predloženia ozdravného programu (s povinnými náležitosťami: plán udržiavania vlastných zdrojov, projekcia ekonomického vývoja, ďalšie informácie požadované NBS) cez obmedzenie výplaty dividend, tantiém a miezd, denné sledovanie finančnej situácie až po obmedzenie nových obchodov podmienené predchádzajúcim súhlasom NBS. Osobitne dôležitý je odsek 9 — ak obchodník s cennými papiermi neplní kapitálové požiadavky podľa § 74, NBS je povinná (nie iba oprávnená) vyzvať ho na prijatie ozdravných opatrení, pričom predstavenstvo musí ozdravný program predložiť do 30 dní a NBS ho musí do desiatich dní schváliť alebo zamietnuť; ak túto lehotu zmešká, program sa fikciou považuje za schválený — ide o typický príklad zákonnej lehoty chrániacej právnu istotu obchodníka pred prieťahmi v konaní.
+Odsek 7 zakotvuje osobnú zodpovednosť fyzických osôb vo vedení — členov predstavenstva a dozornej rady, vedúcich pobočiek, núteného správcu a jeho zástupcu, prokuristov a vedúcich zamestnancov zodpovedných za vnútornú kontrolu. Novela č. 318/2026 Z. z. s účinnosťou od 17. 12. 2026 v tomto odseku nahradila spojenia „nútený správca obchodníka s cennými papiermi“ a „zástupca núteného správcu obchodníka s cennými papiermi“ skrátenými pojmami „nútený správca“ a „zástupca núteného správcu“, pretože legislatívna skratka je po novele zavedená v § 88 ods. 14; okruh postihnuteľných osôb sa tým vecne nemení. Popri pokute do výšky podľa odseku 1 písm. e) im NBS môže uložiť dočasný, pri opakovanom závažnom porušení trvalý zákaz vykonávania funkcie člena riadiaceho orgánu — ide o typický „fit & proper“ nástroj, ktorého uplatnenie má priamy dôsledok aj mimo sankčného konania: osoba, ktorá právoplatným rozhodnutím stratila dôveryhodnosť podľa § 8 písm. b), musí byť z funkcie bezodkladne odvolaná, a to nielen u obchodníka s cennými papiermi, ale aj vo finančnej holdingovej, zmiešanej finančnej holdingovej či investičnej holdingovej spoločnosti. Odseky 8 až 11 upravujú inštitút ozdravných opatrení — od predloženia ozdravného programu (s povinnými náležitosťami: plán udržiavania vlastných zdrojov, projekcia ekonomického vývoja, ďalšie informácie požadované NBS) cez obmedzenie výplaty dividend, tantiém a miezd, denné sledovanie finančnej situácie až po obmedzenie nových obchodov podmienené predchádzajúcim súhlasom NBS. Osobitne dôležitý je odsek 9 — ak obchodník s cennými papiermi neplní kapitálové požiadavky podľa § 74, NBS je povinná (nie iba oprávnená) vyzvať ho na prijatie ozdravných opatrení, pričom predstavenstvo musí ozdravný program predložiť do 30 dní a NBS ho musí do desiatich dní schváliť alebo zamietnuť; ak túto lehotu zmešká, program sa fikciou považuje za schválený — ide o typický príklad zákonnej lehoty chrániacej právnu istotu obchodníka pred prieťahmi v konaní.
 
 Odsek 12 dopĺňa sankčnú právomoc aj voči osobám mimo regulovaného sektora — fyzickej alebo právnickej osobe, ktorá nie je obchodníkom s cennými papiermi ani finančnou inštitúciou. Ide predovšetkým o postih neoprávneného vykonávania činností, na ktoré zákon vyžaduje povolenie (tzv. shadow banking/black market investičných služieb), kde NBS popri pokute (do výšky podľa odseku 25) uloží aj povinnosť vydať bezdôvodné obohatenie poškodenej osobe a súčasne vec oznámi orgánom činným v trestnom konaní — nedovolené poskytovanie investičných služieb totiž napĺňa aj skutkovú podstatu trestného činu neoprávneného podnikania. Odseky 13 až 16 upravujú všeobecné otázky zodpovednosti: uložením sankcie nie je dotknutá zodpovednosť podľa iných predpisov (napr. trestná alebo občianskoprávna), premlčacia doba na uloženie opatrení a pokút je trojročná subjektívna a desaťročná objektívna s možnosťou prerušenia, pričom nedostatky zistené pri dohľade na mieste sa považujú za zistené dňom skončenia dohľadu (čo je významné pre počítanie začiatku plynutia lehoty), a napokon že na nútenú správu nad centrálnym depozitárom sa primerane použijú predpisy o nútenej správe nad bankou.
 

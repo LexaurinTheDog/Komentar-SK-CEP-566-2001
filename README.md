@@ -1,8 +1,10 @@
 # Komentár k zákonu č. 566/2001 Z. z., o cenných papieroch a investičných službách
 
-Odborný komentár k slovenskému Zákonu o cenných papieroch — základnému predpisu kapitálového trhu upravujúcemu cenné papiere a ich vydávanie, zmluvy o cenných papieroch, zabezpečovanie záväzkov cennými papiermi, postavenie a podnikanie obchodníka s cennými papiermi vrátane poskytovania investičných služieb, Garančný fond investícií, centrálneho depozitára a evidenciu cenných papierov, ochranu finančného trhu (zneužívanie trhu, povinné ponuky prevzatia), ako aj dohľad Národnej banky Slovenska nad kapitálovým trhom a sankcie. Zákon nadobudol účinnosť 1. januára 2002. Komentár sa venuje jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 174e) — **331 paragrafových jednotiek**; novelizačné články Čl. IV, VI a VIII, ktorými sa menia a dopĺňajú iné zákony, nie sú predmetom tohto komentára.
+Odborný komentár k slovenskému Zákonu o cenných papieroch — základnému predpisu kapitálového trhu upravujúcemu cenné papiere a ich vydávanie, zmluvy o cenných papieroch, zabezpečovanie záväzkov cennými papiermi, postavenie a podnikanie obchodníka s cennými papiermi vrátane poskytovania investičných služieb, Garančný fond investícií, centrálneho depozitára a evidenciu cenných papierov, ochranu finančného trhu (zneužívanie trhu, povinné ponuky prevzatia), ako aj dohľad Národnej banky Slovenska nad kapitálovým trhom a sankcie. Zákon nadobudol účinnosť 1. januára 2002. Komentár sa venuje jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 174e) — **332 paragrafových jednotiek** a príloha; novelizačné články Čl. IV, VI a VIII, ktorými sa menia a dopĺňajú iné zákony, nie sú predmetom tohto komentára.
 
-Konsolidované znenie k **25. 6. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2001/566/20260625.html).
+Konsolidované znenie k **17. 12. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2001/566/20261217.html).
+
+Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026 (naposledy novelizované zákonom č. 318/2026 Z. z.); prepracované boli ustanovenia § 82, § 85, § 86, § 87, § 88, § 89, § 91, § 93, § 107o, § 144, § 148, § 156 a § 159, novo bol doplnený výklad k § 96a a k prílohe (zoznam preberaných právne záväzných aktov Európskej únie). Budúce znenie zákona nebolo v čase aktualizácie na Slov-Lexe evidované.
 
 ## Obsah
 

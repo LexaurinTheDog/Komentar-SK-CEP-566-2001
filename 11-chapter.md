@@ -34,23 +34,33 @@ Ustanovenie dopĺňa nárokový mechanizmus náhrad z predchádzajúcej kapitoly
 Zdroje fondu a použitie prostriedkov fondu
 
 > (1) Zdrojmi fondu sú
+>
 > a) príspevky podľa § 84,
+>
 > b) výnosy z použitia peňažných prostriedkov podľa odseku 4 vrátane príjmov z predaja štátnych cenných papierov nakúpených podľa odseku 4 písm. a),
+>
 > c) úvery podľa odseku 3,
+>
 > d) prostriedky získané na základe uplatnenia práv, ktoré nadobudol fond podľa § 89,
+>
 > e) iné príjmy podľa osobitného predpisu.
 >
 > (2) Zdrojmi fondu môžu byť návratné finančné výpomoci a dotácie zo štátnych finančných aktív v rozsahu a za podmienok ustanovených osobitnými predpismi88a) a zákonom o štátnom rozpočte.
 >
 > (3) Fond môže požiadať Fond ochrany vkladov, Národnú banku Slovenska,88b) banky alebo pobočky zahraničných bánk o poskytnutie úveru.
 >
-> (4) Peňažné prostriedky fondu sú uložené na osobitných účtoch v Národnej banke Slovenska alebo na osobitných účtoch vedených v Štátnej pokladnici; peňažné prostriedky fondu, ktoré sú uložené na týchto osobitných účtoch, nepodliehajú výkonu rozhodnutia90a) a sú z neho vylúčené.
+> (4) Peňažné prostriedky fondu sú uložené na osobitných účtoch v Národnej banke Slovenska alebo na osobitných účtoch vedených v Štátnej pokladnici. Ak je to nevyhnutné na účely zabezpečenia výplaty náhrad za nedostupný klientsky majetok, peňažné prostriedky fondu môžu byť uložené aj na účtoch v banke alebo pobočke zahraničnej banky. Peňažné prostriedky fondu, ktoré sú uložené na osobitných účtoch podľa prvej vety a účtoch podľa druhej vety, nepodliehajú výkonu rozhodnutia90a) a sú z neho vylúčené.
 >
-> (5) Fond môže zo svojich finančných prostriedkov vytvárať osobitný fond na poskytovanie náhrad za nedostupný klientsky majetok. Peňažné prostriedky fondu možno použiť okrem poskytovania náhrad za finančné nástroje podľa § 87 aj na tieto účely:
+> (5) Fond môže zo svojich finančných prostriedkov vytvárať osobitný fond na poskytovanie náhrad za nedostupný klientsky majetok. Peňažné prostriedky fondu možno použiť okrem poskytovania náhrad za nedostupný klientsky majetok podľa § 87 aj na tieto účely:
+>
 > a) nákup štátnych cenných papierov so splatnosťou do desiatich rokov odo dňa nákupu,
+>
 > b) splátky úverov podľa odseku 3,
+>
 > c) splátky návratných finančných výpomocí podľa odseku 2,
+>
 > d) poskytnutie úveru Fondu ochrany vkladov, najviac do výšky 10 % prostriedkov fondu,
+>
 > e) úhradu nákladov nevyhnutných na zabezpečenie činnosti fondu.
 >
 > (6) Podrobnosti o použití prostriedkov fondu upravia stanovy fondu v súlade s týmto zákonom.
@@ -59,7 +69,11 @@ Zdroje fondu a použitie prostriedkov fondu
 >
 > (8) Účtovnú závierku fondu overuje audítor.
 
-Ustanovenie upravuje finančnú konštrukciu fondu — teda odkiaľ prostriedky pochádzajú a na čo môžu byť použité. Odsek 1 vypočítava primárne zdroje: povinné príspevky obchodníkov (jadro financovania, § 84), výnosy z investovania voľných prostriedkov vrátane obchodovania so štátnymi dlhopismi, úvery a regresne vymožené prostriedky z pohľadávok, ktoré fond nadobudol subrogáciou podľa § 89 po výplate náhrad. Odsek 2 dopĺňa možnosť štátnej finančnej pomoci formou návratných výpomocí alebo dotácií zo štátnych finančných aktív — ide o poistku pre prípad, že by vlastné zdroje fondu boli pri rozsiahlejšom zlyhaní obchodníka nedostatočné, čo je legislatívne riešenie analogické k obdobným ustanoveniam pri Fonde ochrany vkladov. Odsek 3 umožňuje fondu čerpať preklenovací úver od Fondu ochrany vkladov, NBS alebo bánk — praktický nástroj na riešenie dočasného nesúladu medzi okamihom vzniku povinnosti vyplácať náhrady (viazaným na krátke zákonné lehoty) a okamihom, keď má fond k dispozícii dostatočnú likviditu. Odsek 4 zakotvuje osobitný, exekučne imúnny režim úložných účtov fondu v NBS alebo v Štátnej pokladnici — prostriedky fondu nepodliehajú výkonu rozhodnutia, čím sa chránia pred prípadnými veriteľmi fondu alebo tretích osôb, aby zostali vyhradené výlučne na plnenie garančnej funkcie. Odsek 5 vymedzuje prípustné použitie prostriedkov nad rámec priamej výplaty náhrad — konzervatívne investovanie do krátkodobých štátnych dlhopisov, splácanie prijatých úverov a výpomocí, medzifondovú solidaritu s Fondom ochrany vkladov (limitovanú na 10 % prostriedkov) a úhradu prevádzkových nákladov fondu; táto taxatívna úprava bráni použitiu verejnoprávne zhromaždených prostriedkov na rizikové alebo mimoriadne investície. Odseky 6 až 8 dopĺňajú vnútornú finančnú disciplínu fondu — podrobnosti upravujú stanovy, fond vedie účtovníctvo podľa všeobecných predpisov o účtovníctve a jeho účtovná závierka podlieha povinnému auditu, čo zvyšuje transparentnosť hospodárenia s prostriedkami pochádzajúcimi prevažne z povinných príspevkov účastníkov trhu.
+Ustanovenie upravuje finančnú konštrukciu fondu – odkiaľ prostriedky pochádzajú a na čo môžu byť použité. Odsek 1 vypočítava zdroje: povinné príspevky obchodníkov (jadro financovania, § 84), výnosy z použitia peňažných prostriedkov vrátane príjmov z predaja štátnych cenných papierov, úvery, prostriedky získané uplatnením práv, ktoré fond nadobudol podľa § 89 po výplate náhrad, a iné príjmy. Odsek 2 dopĺňa možnosť návratných finančných výpomocí a dotácií zo štátnych finančných aktív – poistku pre prípad, že by vlastné zdroje fondu pri rozsiahlejšom zlyhaní obchodníka nepostačovali. Odsek 3 umožňuje fondu požiadať o úver Fond ochrany vkladov, Národnú banku Slovenska, banky alebo pobočky zahraničných bánk – praktický nástroj na preklenutie nesúladu medzi vznikom povinnosti vyplácať náhrady a dostupnou likviditou.
+
+Odsek 4 zakotvuje osobitný režim úložných účtov fondu. Základným pravidlom zostáva uloženie prostriedkov na osobitných účtoch v Národnej banke Slovenska alebo v Štátnej pokladnici. Novela č. 318/2026 Z. z. s účinnosťou od 17. 12. 2026 doplnila, že ak je to nevyhnutné na zabezpečenie výplaty náhrad za nedostupný klientsky majetok, môžu byť prostriedky fondu uložené aj na účtoch v banke alebo pobočke zahraničnej banky. Zmena nadväzuje na úpravu § 88 ods. 6, podľa ktorej fond vypláca náhrady prostredníctvom poverenej banky, pobočky zahraničnej banky alebo Štátnej pokladnice – prostriedky tak možno umiestniť priamo u subjektu, ktorý výplatu technicky vykonáva. Imunita voči výkonu rozhodnutia sa výslovne vzťahuje na oba typy účtov: prostriedky na osobitných účtoch aj na účtoch v banke alebo pobočke zahraničnej banky nepodliehajú výkonu rozhodnutia a sú z neho vylúčené, takže zostávajú vyhradené na plnenie garančnej funkcie fondu.
+
+Odsek 5 umožňuje vytvárať osobitný fond na poskytovanie náhrad a vymedzuje prípustné použitie prostriedkov popri poskytovaní náhrad za nedostupný klientsky majetok podľa § 87 (novela tu terminologicky nahradila doterajšie „finančné nástroje“ pojmom „nedostupný klientsky majetok“, čím zosúladila text s § 82 a § 87): nákup štátnych cenných papierov so splatnosťou do desiatich rokov, splátky prijatých úverov a návratných výpomocí, poskytnutie úveru Fondu ochrany vkladov najviac do 10 % prostriedkov fondu a úhradu nákladov nevyhnutných na činnosť fondu. Taxatívne vymedzenie bráni použitiu prostriedkov zhromaždených z povinných príspevkov na iné účely. Odseky 6 až 8 dopĺňajú vnútornú finančnú disciplínu – podrobnosti upravujú stanovy, fond vedie účtovníctvo podľa osobitného predpisu a jeho účtovnú závierku overuje audítor.
 
 ### § 92
 
@@ -80,30 +94,47 @@ Rada fondu
 >
 > (2) Rada fondu sa skladá z deviatich členov. Ich funkčné obdobie je štvorročné.
 >
-> (3) Dvoma členmi rady fondu sú zástupcovia ministerstva, ktorých zo zamestnancov ministerstva vymenúva a odvoláva minister financií. Tromi členmi rady fondu sú zástupcovia Národnej banky Slovenska, ktorých vymenúva a odvoláva guvernér Národnej banky Slovenska. Ďalších štyroch členov rady fondu volia a odvolávajú zástupcovia obchodníkov s cennými papiermi, na ktorých sa vzťahuje povinnosť podľa § 83, na schôdzi zástupcov obchodníkov s cennými papiermi. Zástupcovia jednotlivých obchodníkov s cennými papiermi sú určení ich štatutárnym orgánom a na schôdzi zástupcov obchodníkov s cennými papiermi majú hlasy v takom vzájomnom pomere, aký tvoria príspevky obchodníkov s cennými papiermi zaplatené do fondu podľa § 84 ods. 6. O priebehu schôdze zástupcov obchodníkov s cennými papiermi a o výsledku voľby členov rady fondu sa vyhotovuje notárska zápisnica.
+> (3) Dvoma členmi rady fondu sú zástupcovia ministerstva, ktorých zo zamestnancov ministerstva vymenúva a odvoláva minister financií. Tromi členmi rady fondu sú zástupcovia Národnej banky Slovenska, ktorých vymenúva a odvoláva guvernér Národnej banky Slovenska. Ďalších štyroch členov rady fondu volia a odvolávajú zástupcovia obchodníkov s cennými papiermi, na ktorých sa vzťahujú § 83 a 83b, na schôdzi zástupcov obchodníkov s cennými papiermi. Zástupcovia jednotlivých obchodníkov s cennými papiermi sú určení ich štatutárnym orgánom a na schôdzi zástupcov obchodníkov s cennými papiermi majú hlasy v takom vzájomnom pomere, aký tvoria príspevky obchodníkov s cennými papiermi zaplatené do fondu podľa § 84 ods. 6. O priebehu schôdze zástupcov obchodníkov s cennými papiermi a o výsledku voľby členov rady fondu sa vyhotovuje notárska zápisnica.
 >
 > (4) Člen rady fondu má právo na náhradu výdavkov, ktoré mu vznikli v súvislosti s výkonom jeho funkcie.
 >
 > (5) Rada fondu
+>
 > a) volí a odvoláva členov prezídia fondu,
+>
 > b) volí a odvoláva členov dozornej rady fondu s výnimkou podľa § 95 ods. 2,
+>
 > c) volí a odvoláva predsedu rady fondu a podpredsedu rady fondu,
+>
 > d) schvaľuje rokovací poriadok rady fondu a rokovací poriadok prezídia fondu,
+>
 > e) schvaľuje stanovy fondu,
+>
 > f) schvaľuje rozpočet fondu; súčasťou rozpočtu fondu je aj rozpočet nákladov fondu podľa § 91 ods. 5 písm. e),
+>
 > g) schvaľuje ročnú účtovnú závierku fondu,
+>
 > h) schvaľuje výročnú správu o činnosti fondu za predchádzajúci rok, ktorá sa uloží do verejnej časti registra účtovných závierok,
+>
 > i) rozhoduje o výplate náhrad z fondu v súlade s týmto zákonom a určuje spôsob výplaty náhrad,
+>
 > j) schvaľuje použitie zdrojov fondu,
+>
 > k) určuje výšku ročných príspevkov obchodníkov s cennými papiermi a lehotu splatnosti mimoriadnych príspevkov,
+>
 > l) schvaľuje pravidlá postupu fondu vrátane postupu jeho orgánov a postupu ďalších osôb pri zabezpečovaní vyplácania náhrad za zákonom chránený nedostupný klientsky majetok,
+>
 > m) schvaľuje zásady odmeňovania zamestnancov fondu a odmeňovanie členov orgánov fondu,
+>
 > n) schvaľuje všeobecné podmienky vyplácania náhrad za nedostupný klientsky majetok u obchodníkov s cennými papiermi,
+>
 > o) rozhoduje o ďalších záležitostiach v pôsobnosti fondu, ktoré nie sú v pôsobnosti iných orgánov fondu.
 >
 > (6) Rozhodnutia rady fondu podpisujú najmenej dvaja členovia rady fondu, z ktorých aspoň jeden je predsedom rady fondu alebo podpredsedom rady fondu.
 
-Rada fondu je koncipovaná ako tripartitný orgán reprezentujúci tri kľúčové záujmové skupiny: štát (ministerstvo financií — 2 členovia), orgán dohľadu (Národná banka Slovenska — 3 členovia, teda relatívna väčšina, čo zdôrazňuje dohľadovú dimenziu fondu) a regulovaný sektor (obchodníci s cennými papiermi — 4 členovia volení na schôdzi zástupcov). Zaujímavosťou je väzobný mechanizmus hlasovania obchodníkov na ich vlastnej schôdzi — hlasy sa neprideľujú rovným dielom, ale v pomere zaplatených príspevkov podľa § 84 ods. 6, čím sa premietava princíp „kto viac platí, má väčší vplyv na výber svojich zástupcov“ analogicky ku kapitálovým spoločnostiam, hoci pri samotnom hlasovaní rady fondu už tento princíp neplatí (každý z deviatich členov rady má jeden hlas). Požiadavka notárskej zápisnice o priebehu schôdze zástupcov a výsledku voľby (odsek 3 in fine) je procesnou zárukou riadneho a preukázateľného priebehu voľby, dôležitou najmä pre prípad sporu o platnosť mandátu člena rady. Odsek 5 vypočítava mimoriadne široký katalóg právomocí rady fondu ako najvyššieho orgánu — od personálnej právomoci (voľba prezídia a dozornej rady), cez normotvornú právomoc vo vzťahu k vlastným vnútorným predpisom fondu (rokovací poriadok, stanovy, pravidlá postupu, všeobecné podmienky vyplácania náhrad), rozpočtovú a účtovnú kontrolu, až po najdôležitejšiu vecnú právomoc — rozhodovanie o samotnej výplate náhrad z fondu (písmeno i)) a o určení výšky ročných príspevkov (písmeno k)), teda o kľúčových parametroch fungovania celého systému ochrany klientov. Odsek 6 stanovuje formálnu požiadavku dvojpodpisu na rozhodnutiach rady s povinnou účasťou predsedu alebo podpredsedu — ide o kontrolný mechanizmus proti jednostrannému alebo neoprávnenému vydávaniu rozhodnutí v mene fondu.
+Rada fondu je koncipovaná ako tripartitný orgán reprezentujúci tri kľúčové záujmové skupiny: štát (ministerstvo financií – 2 členovia), orgán dohľadu (Národná banka Slovenska – 3 členovia) a regulovaný sektor (obchodníci s cennými papiermi – 4 členovia volení na schôdzi zástupcov). Funkčné obdobie členov je štvorročné. Zaujímavosťou je mechanizmus hlasovania obchodníkov na ich schôdzi – hlasy sa neprideľujú rovným dielom, ale v pomere príspevkov zaplatených do fondu podľa § 84 ods. 6, čím sa premieta princíp „kto viac platí, má väčší vplyv na výber svojich zástupcov“; pri samotnom hlasovaní rady fondu už tento princíp neplatí. Novela č. 318/2026 Z. z. s účinnosťou od 17. 12. 2026 upravila okruh obchodníkov, ktorí volia členov rady: namiesto obchodníkov, „na ktorých sa vzťahuje povinnosť podľa § 83“, ide o obchodníkov, „na ktorých sa vzťahujú § 83 a 83b“. Na schôdzi sa tak môžu zúčastniť aj zástupcovia pobočiek zahraničných obchodníkov, ktoré sa dobrovoľne zapojili do systému ochrany klientov v Slovenskej republike podľa § 83b a platia do fondu príspevky.
+
+Požiadavka notárskej zápisnice o priebehu schôdze zástupcov a výsledku voľby (odsek 3 in fine) je procesnou zárukou riadneho a preukázateľného priebehu voľby, dôležitou najmä pre prípad sporu o platnosť mandátu člena rady. Odsek 4 priznáva členom rady náhradu výdavkov. Odsek 5 vypočítava široký katalóg právomocí rady fondu ako najvyššieho orgánu – od personálnej právomoci (voľba prezídia a dozornej rady, predsedu a podpredsedu rady), cez schvaľovanie vnútorných predpisov fondu (rokovacie poriadky, stanovy, pravidlá postupu, všeobecné podmienky vyplácania náhrad), rozpočtovú a účtovnú kontrolu, až po najdôležitejšie vecné právomoci – rozhodovanie o výplate náhrad a určení spôsobu výplaty (písmeno i)) a určenie výšky ročných príspevkov a lehoty splatnosti mimoriadnych príspevkov (písmeno k)). Na tieto rozhodnutia sa podľa nového § 96a nevzťahuje správny poriadok, nie je proti nim prípustný opravný prostriedok a nie sú preskúmateľné správnym súdom. Odsek 6 stanovuje požiadavku dvoch podpisov na rozhodnutiach rady s povinnou účasťou predsedu alebo podpredsedu – kontrolný mechanizmus proti jednostrannému vydávaniu rozhodnutí v mene fondu.
 
 ### § 94
 
@@ -146,6 +177,18 @@ Kancelária fondu
 > Úlohy spojené s odborným, organizačným, administratívnym a technickým zabezpečením činnosti a bežného chodu fondu a jeho orgánov zabezpečuje kancelária fondu. Kanceláriu fondu tvoria zamestnanci fondu a riadi ju predseda prezídia. Podrobnosti o postavení a činnosti kancelárie fondu ustanovia stanovy fondu.
 
 Kancelária fondu nie je samostatným orgánom fondu v zmysle § 92 (nemá rozhodovaciu právomoc), ale výkonným administratívnym aparátom, ktorý zabezpečuje bežnú prevádzku a odbornú, organizačnú a technickú podporu pre orgány fondu — typicky prípravu podkladov pre rozhodovanie rady a prezídia, technické zabezpečenie procesu výplaty náhrad, vedenie evidencie príspevkov obchodníkov, komunikáciu s klientmi uplatňujúcimi si nárok na náhradu a podobne. Skutočnosť, že kanceláriu riadi predseda prezídia (teda štatutárny orgán fondu), zabezpečuje jednotu riadenia medzi rozhodovacou a výkonnou zložkou fondu — nejde tak o oddelený sekretariát podriadený rade, ale o priamy nástroj výkonu rozhodnutí štatutárneho orgánu. Zákon ponecháva podrobnú organizáciu kancelárie (počet a štruktúru útvarov, deľbu právomocí a podobne) na úpravu stanovami, čo umožňuje flexibilné prispôsobenie internej organizácie aktuálnej záťaži fondu (napríklad výrazné rozšírenie kapacít v období vybavovania hromadných náhrad pri zlyhaní väčšieho obchodníka).
+
+### § 96a
+
+> Na postup a rozhodovanie fondu podľa tohto zákona sa nevzťahuje správny poriadok; proti rozhodnutiu fondu nemožno podať opravný prostriedok a toto rozhodnutie nie je preskúmateľné správnym súdom.76a)
+
+Paragraf 96a vložila do zákona novela č. 318/2026 Z. z. s účinnosťou od 17. 12. 2026. Ustanovenie vymedzuje procesný režim postupu a rozhodovania Garančného fondu investícií: na postup a rozhodovanie fondu podľa tohto zákona sa nevzťahuje správny poriadok, proti rozhodnutiu fondu nemožno podať opravný prostriedok a rozhodnutie nie je preskúmateľné správnym súdom (poznámka pod čiarou odkazuje na § 7 písm. h) Správneho súdneho poriadku). Systematicky je zaradené medzi ustanovenia o orgánoch a organizácii fondu a dopadá na všetky rozhodnutia fondu podľa zákona – najmä na rozhodovanie rady fondu o výplate náhrad a spôsobe výplaty, o výške ročných príspevkov a lehotách splatnosti mimoriadnych príspevkov (§ 93 ods. 5 písm. i) a k), § 85 ods. 3), ako aj na overovanie prihlásených nárokov a výpočet náhrad podľa § 88.
+
+Úprava je paralelou k § 86 ods. 4, ktorý rovnako vylučuje správny poriadok, opravné prostriedky a prieskum správnym súdom pri vyhlásení obchodníka Národnou bankou Slovenska za neschopného plniť záväzky voči klientom. Jej účelom je zabezpečiť rýchlosť a definitívnosť postupu fondu v situácii, keď je potrebné v krátkych lehotách spracovať veľký počet nárokov, a vylúčiť pochybnosti, či fond pri plnení svojich úloh rozhoduje ako orgán verejnej správy v správnom konaní.
+
+Vylúčenie správneho poriadku a správneho súdnictva neznamená, že klient zostáva bez ochrany. Nárok na náhradu má súkromnoprávnu povahu a podľa § 87 ods. 12 o sporoch súvisiacich s náhradami a ich vyplácaním rozhoduje súd; ochrana sa teda presúva zo správnej do súdnej sporovej roviny. Obdobne sa obchodník, ktorý nesúhlasí s výškou príspevku, nemôže brániť odvolaním v správnom konaní ani správnou žalobou.
+
+Príklad: Fond pri overovaní nároku dospeje k záveru, že klient je osobou s osobitným vzťahom k obchodníkovi podľa § 87 ods. 8, a náhradu mu neposkytne. Klient nemôže podať odvolanie ani správnu žalobu; svoj nárok voči fondu môže uplatniť na súde podľa § 87 ods. 12.
 
 ### § 97
 
